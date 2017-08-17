@@ -1,5 +1,5 @@
 Welcome to the MasterERP wiki!
-# Tela de Estoque 
+# controle de Estoque 
 ## Funcionalidade principal é o controle de estoque da empresa.
 A partir da tela inicial é possível fazer uma pesquisa do produto usando o nome ou o código, é possível inserir um novo produto em um botão próprio, a baixo encontra-se uma tabela com o nome, código, quantidade em estoque e a categoria, com isto pode ser utilizado para uma rápida navegação para realizar alguma consulta, é possível alterar estas informações, também será exibida informações complementares como por exemplo as informações da nota fiscal.
 Na tela de cadastro será usada para incluir um novo produtos com algumas poucas informações como o nome, fornecedor, código de rastreio, código para uso no sistema e categoria e ira conter 2 botões um para salvar e outro para cancelar e voltar a tela inicial.
